@@ -39,7 +39,7 @@ messages = [
 
 for _ in range(20):
     response = client.chat.completions.create(
-        model=os.environ.get("AI_AGENT_MODEL", "openai/gpt-oss-20b:free"),,
+        model=os.environ.get("AI_AGENT_MODEL", "openai/gpt-oss-20b:free"),
         messages=messages,
         tools=available_functions,
     )
